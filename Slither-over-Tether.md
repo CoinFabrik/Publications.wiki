@@ -1,4 +1,3 @@
-# Slither over Tether
 Results of running slither on tether.sol
 
 ## Compilation warnings/error
